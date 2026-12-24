@@ -1,0 +1,43 @@
+name: Build TicTacToe iOS
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          xcodebuild -version
+          xcodebuild -list -project TicTacToe.xcodeproj
+
+      - name: Build for iPhone (unsigned)
+        run: |
+          xcodebuild \
+            -project TicTacToe.xcodeproj \
+            -scheme TicTacToe \
+            -configuration Release \
+            -sdk iphoneos \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Package app
+        run: |
+          APP_PATH="build/DerivedData/Build/Products/Release-iphoneos/TicTacToe.app"
+          test -d "$APP_PATH"
+          ditto -c -k --sequesterRsrc --keepParent "$APP_PATH" TicTacToe-iOS-App.zip
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TicTacToe-iOS-unsigned-app
+          path: TicTacToe-iOS-App.zip
+          if-no-files-found: error
