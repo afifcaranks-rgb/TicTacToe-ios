@@ -1,0 +1,250 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 50;
+
+    objects = {
+        A10000000000000000000001 = {
+            isa = PBXProject;
+            attributes = {
+                LastUpgradeCheck = 1300;
+                TargetAttributes = {
+                    A10000000000000000000002 = {
+                        CreatedOnToolsVersion = 13.0;
+                    };
+                };
+            };
+            buildConfigurationList = A10000000000000000000005;
+            compatibilityVersion = "Xcode 9.3";
+            developmentRegion = en;
+            mainGroup = A10000000000000000000006;
+            productRefGroup = A10000000000000000000007;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (
+                A10000000000000000000002,
+            );
+        };
+
+        A10000000000000000000002 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A10000000000000000000008;
+            buildPhases = (
+                A10000000000000000000009,
+                A1000000000000000000000A,
+                A1000000000000000000000B,
+            );
+            buildRules = ();
+            dependencies = ();
+            name = TicTacToe;
+            productName = TicTacToe;
+            productReference = A10000000000000000000004;
+            productType = "com.apple.product-type.application";
+        };
+
+        A10000000000000000000003 = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = AppDelegate.swift;
+            sourceTree = "<group>";
+        };
+
+        A1000000000000000000000C = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = ViewController.swift;
+            sourceTree = "<group>";
+        };
+
+        A1000000000000000000000D = {
+            isa = PBXFileReference;
+            lastKnownFileType = text.plist.xml;
+            path = Info.plist;
+            sourceTree = "<group>";
+        };
+
+        A10000000000000000000004 = {
+            isa = PBXFileReference;
+            explicitFileType = wrapper.application;
+            includeInIndex = 0;
+            path = TicTacToe.app;
+            sourceTree = BUILT_PRODUCTS_DIR;
+        };
+
+        A10000000000000000000006 = {
+            isa = PBXGroup;
+            children = (
+                A1000000000000000000000E,
+                A10000000000000000000007,
+            );
+            sourceTree = "<group>";
+        };
+
+        A1000000000000000000000E = {
+            isa = PBXGroup;
+            children = (
+                A10000000000000000000003,
+                A1000000000000000000000C,
+                A1000000000000000000000D,
+            );
+            path = TicTacToe;
+            sourceTree = "<group>";
+        };
+
+        A10000000000000000000007 = {
+            isa = PBXGroup;
+            children = (
+                A10000000000000000000004,
+            );
+            name = Products;
+            sourceTree = "<group>";
+        };
+
+        A10000000000000000000009 = {
+            isa = PBXSourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = (
+                A1000000000000000000000F,
+                A10000000000000000000010,
+            );
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+
+        A1000000000000000000000A = {
+            isa = PBXFrameworksBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+
+        A1000000000000000000000B = {
+            isa = PBXResourcesBuildPhase;
+            buildActionMask = 2147483647;
+            files = ();
+            runOnlyForDeploymentPostprocessing = 0;
+        };
+
+        A10000000000000000000011 = {
+            isa = PBXBuildFile;
+            fileRef = A10000000000000000000003;
+        };
+
+        A10000000000000000000012 = {
+            isa = PBXBuildFile;
+            fileRef = A1000000000000000000000C;
+        };
+
+        A1000000000000000000000F = {
+            isa = PBXBuildFile;
+            fileRef = A10000000000000000000003;
+        };
+
+        A10000000000000000000010 = {
+            isa = PBXBuildFile;
+            fileRef = A1000000000000000000000C;
+        };
+
+        A10000000000000000000005 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                A10000000000000000000013,
+                A10000000000000000000014,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+
+        A10000000000000000000008 = {
+            isa = XCConfigurationList;
+            buildConfigurations = (
+                A10000000000000000000015,
+                A10000000000000000000016,
+            );
+            defaultConfigurationIsVisible = 0;
+            defaultConfigurationName = Release;
+        };
+
+        A10000000000000000000013 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                SDKROOT = iphoneos;
+                IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Debug;
+        };
+
+        A10000000000000000000014 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                SDKROOT = iphoneos;
+                IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+            };
+            name = Release;
+        };
+
+        A10000000000000000000015 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                PRODUCT_BUNDLE_IDENTIFIER = com.afifi.tictactoe;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                INFOPLIST_FILE = TicTacToe/Info.plist;
+                SDKROOT = iphoneos;
+                IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+                CODE_SIGNING_ALLOWED = NO;
+                ARCHS = arm64;
+            };
+            name = Debug;
+        };
+
+        A10000000000000000000016 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                PRODUCT_BUNDLE_IDENTIFIER = com.afifi.tictactoe;
+                PRODUCT_NAME = "$(TARGET_NAME)";
+                INFOPLIST_FILE = TicTacToe/Info.plist;
+                SDKROOT = iphoneos;
+                IPHONEOS_DEPLOYMENT_TARGET = 12.0;
+                SWIFT_VERSION = 5.0;
+                TARGETED_DEVICE_FAMILY = 1;
+                CODE_SIGNING_ALLOWED = NO;
+                ARCHS = arm64;
+            };
+            name = Release;
+        };
+    };
+
+
+        A1000000000000000000001D = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = StatisticsViewController.swift;
+            sourceTree = "<group>";
+        };
+
+        A1000000000000000000001E = {
+            isa = PBXBuildFile;
+            fileRef = A1000000000000000000001D;
+        };
+
+
+        A1000000000000000000001F = {
+            isa = PBXFileReference;
+            lastKnownFileType = sourcecode.swift;
+            path = ThemeManager.swift;
+            sourceTree = "<group>";
+        };
+
+        A10000000000000000000020 = {
+            isa = PBXBuildFile;
+            fileRef = A1000000000000000000001F;
+        };
+
+    rootObject = A10000000000000000000001;
+}
